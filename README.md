@@ -26,7 +26,7 @@ A two-person product. I own the backend, AI pipeline, admin console, and infrast
 - Keeps every image model behind one interface, so models, prompts, and prices change without a deploy
 - Checks faces, hands, and photo quality with ONNX models on the server before any paid model call
 
-#### [FunCards](https://funcards.ir/en/): Hokm, Shelem, and Chaharbarg
+#### [FunCards](https://funcards.fun/en/): Hokm, Shelem, and Chaharbarg
 Three live multiplayer card games: Flutter apps, NestJS real-time backend, React admin dashboard, and production servers.
 - Claude-based agents judge player reports, draft support replies, and watch purchases, with risky actions held for a person
 - Computer opponents at five skill levels; the strongest use Monte Carlo search
