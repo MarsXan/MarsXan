@@ -1,44 +1,55 @@
 # Hi there, I'm Mohsen 👋
 
-I'm a Mobile Development Lead and Backend Developer dedicated to building high-performance Android, iOS, and backend applications. I focus on delivering robust, scalable, and efficient solutions, whether creating immersive mobile experiences or architecting a powerful backend infrastructure.
+**Senior Software Engineer & Technical Lead · Applied AI · Full-Stack Product Delivery**
+
+Senior engineer and technical lead with 10+ years building products for companies in Australia, Italy, and Iran, including 5+ years leading cross-functional teams. I take products from an unclear requirement to a working release across backend, web, mobile, and infrastructure. My current focus is applied AI, with generative image pipelines and AI agents running in production.
 
 ---
 
 ### 🛠️ Technical Skills
 
-| Area                   | Technologies                                                   |
-|------------------------|----------------------------------------------------------------|
-| **Mobile Development** | Android (Kotlin, Jetpack Compose), iOS (Swift, SwiftUI), Flutter |
-| **Backend Development**| Node.js, NestJS, TypeORM, Firebase, SQL, NoSQL                 |
-| **Architecture**       | Microservices, MVVM, MVI, Clean Architecture                   |
-| **DevOps**             | Docker, Jenkins, GitLab CI, GCP                                |
-| **Tools**              | Firebase, Google Cloud Platform, ARKit                         |
+| Area | Technologies |
+|------|--------------|
+| **Applied AI** | Gemini, Claude, OpenRouter, fal.ai, prompt design, structured outputs, guardrails, evaluation harnesses, model fallback, ONNX, MediaPipe, agent tooling for Claude Code |
+| **Backend & Data** | Node.js, NestJS, TypeScript, Python, WebSockets, PostgreSQL, Redis, BullMQ, ClickHouse, Firebase, Google Cloud Platform |
+| **Web & Mobile** | Angular, React, RxJS, PWA, iOS (Swift, SwiftUI, UIKit, ARKit), Android (Kotlin, Jetpack Compose), Flutter |
+| **Deployment & Operations** | Docker, Linux, Cloudflare Workers, GitHub Actions, GitLab CI, Jenkins, Prometheus, Grafana |
+| **Architecture** | Clean Architecture, MVVM / MVVM-C, MVI, VIPER, modular and event-driven design |
 
 ---
 
 ### 🚀 Current Projects
 
-#### **Time-Tracking and Productivity App**
-- **Backend**: NestJS, WebSocket integration for real-time tracking
-- **Features**:
-  - Role-based access control with Passport.js (ADMIN, MANAGER, EMPLOYEE, USER roles)
-  - Real-time activity tracking, session management, and dynamic user settings
-  - Reporting microservice utilizing shared library/package, JWT guards, and Docker Compose
+#### [Ayne](https://ayne-app.ir/download): AI beauty try-on app
+A two-person product. I own the backend, AI pipeline, admin console, and infrastructure.
+- Turns one selfie into a new hairstyle, makeup look, or nail design, and scores skin condition with a vision model
+- Keeps every image model behind one interface, so models, prompts, and prices change without a deploy
+- Checks faces, hands, and photo quality with ONNX models on the server before any paid model call
 
-#### **Crypto Arbitrage Detector**
-- **Stack**: NestJS, Angular, Redis
-- **Description**: A real-time crypto arbitrage detection tool with a 90% detection accuracy, providing users with timely alerts.
+#### [FunCards](https://funcards.ir/en/): Hokm, Shelem, and Chaharbarg
+Three live multiplayer card games: Flutter apps, NestJS real-time backend, React admin dashboard, and production servers.
+- Claude-based agents judge player reports, draft support replies, and watch purchases, with risky actions held for a person
+- Computer opponents at five skill levels; the strongest use Monte Carlo search
 
-#### **Fog Computing Simulator**
-- Developed a toolkit for **fog/edge computing** using Java and Kotlin, increasing simulation accuracy by 30% and reducing processing time by 25%.
+#### AI Training Coach (in development)
+A workout app that reads a photo of a written program into a structured plan and answers training questions from the athlete's own anonymized numbers, with refusals, usage limits, and evaluation harnesses.
 
 ---
 
-### 🌱 Personal Projects
+### 🤖 Tools for AI Coding Agents
 
-- **AirBox: Online Air Mail** – A cross-platform drone delivery app with real-time tracking and notifications.
-- **Android Malware Detector** – Collaborated on a machine learning project, improving malware detection rates by 40%.
-- **Yass Donation Apps** – Developed Android, iOS, and web donation apps using Flutter, RxDart, and Firebase.
+- **[Keel](https://github.com/MarsXan/keel)**: Claude Code plugin that holds agents to approved plans, protected tests, and human-approved commits
+- **[AgentBoard](https://github.com/MarsXan/agent_board)**: native macOS app for running a team of coding agents side by side, with editable build, review, and approval workflows
+
+---
+
+### 🌱 Earlier Projects
+
+- **Yass**: donation apps for Android, iOS, and web in Flutter, Kotlin, and Swift
+- **Crypto Arbitrage Detector**: real-time detection tool with NestJS, Angular, and Redis
+- **AirBox**: cross-platform app for sending packages by drone, with real-time tracking
+- **Time-Tracking App**: productivity monitor built on NestJS with WebSocket-based session tracking
+- **Fog Computing Simulator** and **Android Malware Detector**: machine-learning projects in edge simulation and malware detection
 
 ---
 
